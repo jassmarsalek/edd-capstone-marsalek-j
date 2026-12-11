@@ -224,3 +224,131 @@ I have not selected or designed a final solution.
 ### Assistance Acknowledgment
 
 I used ChatGPT to assist with identifying existing approaches, organizing research sources, comparing strengths and limitations, identifying a potential unmet need, and drafting written content.
+
+---
+
+## Day 4 — Compare Problems and Evaluate Scope
+
+**Date:** 12/10/2026
+
+### Questions and Searches
+
+I focused on comparing my three candidate problems and determining which problem would be most appropriate for further engineering investigation.
+
+My investigation focused on the following questions:
+
+- Which candidate has the strongest supporting evidence?
+- Which problem would be most realistic to investigate?
+- Which problem has meaningful and measurable outcomes?
+- What constraints could affect the investigation?
+- Do existing approaches adequately address the recommended problem?
+- Is the recommended problem compatible with the engineering capstone requirements?
+
+I reviewed my eleven existing research sources and the three existing approaches documented during Day 3.
+
+### Evidence and Decisions
+
+I developed a decision matrix using seven equally weighted evaluation criteria:
+
+- Evidence of need.
+- Potential impact.
+- Research accessibility.
+- Measurability.
+- Remaining need.
+- Feasibility.
+- Engineering relevance.
+
+Each candidate received a score from 1 to 5 for each criterion.
+
+The results were:
+
+| Candidate | Total Score | Rank |
+|---|---:|---:|
+| A — Robotics Lab Organization | 30/35 | 1 |
+| B — Classroom Bell Notifications | 22/35 | 3 |
+| C — Drinking Fountain Maintenance | 24/35 | 2 |
+
+Candidate A received the highest overall score because of its potentially accessible investigation setting, manageable scope, and measurable outcomes.
+
+The EPA's 5S guidance and the research by Gupta and Chandna support the relationship between workplace organization and efficiency [S1, S8].
+
+Additional research identified established approaches involving visual storage, usability principles, and digital inventory management [S2, S9, S10, S11].
+
+Candidate C received the second-highest score because drinking water access may affect a large portion of the school population. However, investigating potential water-quality concerns may require specialized testing, maintenance records, and additional permissions [S3, S4, S5].
+
+Candidate B received the lowest score because the available research does not directly establish that unreliable school bells contribute to tardiness at my school [S6, S7].
+
+The decision matrix scores represent preliminary judgments rather than experimentally measured results.
+
+### Recommended Problem and Scope
+
+I selected disorganized tools and parts in a shared high school robotics lab as my recommended problem for further engineering investigation.
+
+I narrowed the investigation to one robotics lab, shared hand tools, commonly used robotics components, existing storage locations, and organization procedures.
+
+I excluded redesigning the entire robotics lab, investigating other classrooms, and developing a final product before validating the problem.
+
+This limited scope may make the investigation more manageable within the available capstone timeline.
+
+### Preliminary Success Measures
+
+I identified several potential measurable outcomes:
+
+- Average time required to locate tools.
+- Percentage of tools successfully located.
+- Number of misplaced tools and components.
+- Percentage of equipment stored correctly.
+- Time required to return equipment.
+- Ability to identify missing equipment.
+- User feedback regarding equipment accessibility.
+
+I decided not to establish specific numerical performance targets because I have not collected baseline measurements.
+
+Establishing current conditions would help determine whether the problem is significant and provide a basis for evaluating future improvements.
+
+### Preliminary Capstone Compatibility
+
+Robotics lab organization appears to be a promising candidate for the engineering capstone because it involves usability, equipment accessibility, workspace efficiency, and shared storage systems.
+
+Potential resources include existing robotics equipment, storage materials, timing devices, inventory checklists, spreadsheets, and guidance from my engineering teacher or robotics coach.
+
+Potential constraints include available time, storage space, project funding, equipment access, school procedures, safety requirements, and student privacy.
+
+Any structured observations, interviews, surveys, or other investigations involving participants would require teacher approval.
+
+The problem's compatibility remains preliminary because resource availability, local measurements, and necessary permissions have not been confirmed.
+
+### Reflection
+
+The decision matrix helped me compare the three candidate problems using consistent criteria instead of selecting a problem based only on personal preference.
+
+I learned that the problem with the greatest potential impact is not necessarily the most appropriate problem for an engineering capstone. Research accessibility, available resources, measurable outcomes, and feasibility are also important considerations.
+
+I also learned that identifying measurable outcomes is different from establishing numerical success targets. Baseline measurements are necessary before determining what improvements would be realistic and meaningful.
+
+Although robotics lab organization received the highest score, existing approaches may already address the problem if they are implemented properly.
+
+Further investigation is necessary to determine whether a meaningful unmet need exists.
+
+### Current Decision
+
+My recommended problem for further engineering investigation is **Candidate A — Disorganized Robotics Lab Tools and Parts**.
+
+My backup problem remains **Candidate C — Poorly Maintained Campus Drinking Fountains**.
+
+I have selected a problem to investigate further, but I have not selected or designed a final engineering solution.
+
+### Next Steps
+
+- Complete the final problem recommendation.
+- Summarize the evidence supporting the recommended problem.
+- Explain existing approaches and the potential remaining need.
+- Justify why the problem deserves further engineering investigation.
+- Document limitations, counterevidence, and future investigation steps.
+- Obtain peer feedback on the recommendation.
+- Respond to peer feedback and make appropriate revisions.
+- Review the GitHub repository for completeness.
+
+### Assistance Acknowledgment
+
+I used ChatGPT to assist with developing the decision matrix, comparing candidate problems, defining the investigation scope, identifying preliminary success measures, evaluating capstone compatibility, and drafting written content.
