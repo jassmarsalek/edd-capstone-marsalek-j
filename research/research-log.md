@@ -352,3 +352,126 @@ I have selected a problem to investigate further, but I have not selected or des
 ### Assistance Acknowledgment
 
 I used ChatGPT to assist with developing the decision matrix, comparing candidate problems, defining the investigation scope, identifying preliminary success measures, evaluating capstone compatibility, and drafting written content.
+
+---
+
+## Day 5 — Final Recommendation and Reflection
+
+**Date:** 12/10/2026
+
+### Questions and Searches
+
+I focused on completing my final problem recommendation and evaluating whether my research supports further engineering investigation.
+
+My final research questions included:
+
+- Does the available evidence justify further investigation?
+- What limitations remain in the existing research?
+- Do existing approaches adequately address the problem?
+- Is the recommended problem compatible with the specific engineering capstone requirements?
+- What additional evidence is necessary before developing an engineering solution?
+
+I used my eleven previously documented research sources to complete the recommendation.
+
+### Evidence and Decisions
+
+I completed all eight sections of my problem recommendation:
+
+1. Recommended Problem and Context.
+2. Evidence of Need.
+3. Existing Approaches and Remaining Need.
+4. Why This Problem Is Worth Further Investigation.
+5. Investigation Questions and Preliminary Success Measures.
+6. Preliminary Capstone Compatibility.
+7. Limitations, Counterevidence, and Next Steps.
+8. Reflection and Assistance Acknowledgment.
+
+The EPA's 5S guidance and the research by Gupta and Chandna support the general relationship between workplace organization and efficiency [S1, S8].
+
+Additional research provided information about usability principles, visual storage methods, and digital inventory systems [S2, S9, S10, S11].
+
+However, none of these sources directly establishes the frequency or severity of equipment organization problems in my school's robotics lab.
+
+I also corrected a misplaced source reflection in my research notes.
+
+### Final Problem Recommendation
+
+My recommended problem is disorganized tools and parts in a shared high school robotics lab.
+
+I selected this problem because of its potentially manageable scope, accessible investigation setting, supporting research, and measurable outcomes.
+
+The decision matrix developed during Day 4 produced the following results:
+
+| Candidate | Score | Rank |
+|---|---:|---:|
+| Robotics Lab Organization | 30/35 | 1 |
+| Drinking Fountain Maintenance | 24/35 | 2 |
+| Classroom Bell Notifications | 22/35 | 3 |
+
+Drinking fountain maintenance remains my backup problem.
+
+These scores represent preliminary judgments rather than experimentally measured results.
+
+### Capstone Compatibility
+
+I expanded my compatibility analysis to address the specific engineering capstone requirements, including:
+
+- Digital control system.
+- Restrictions on using the VEX V5 Brain.
+- Output display.
+- Manual user input.
+- Automatic sensor.
+- Actuators, mechanisms, and hardware.
+- Logic, processing, and control.
+- The 250 g PETG or PLA filament limit.
+- The $20 limit for pre-approved student-purchased parts.
+- System integration and reliability.
+- Safety, construction, and appearance.
+
+Although robotics lab organization may provide opportunities to incorporate these requirements, further investigation is necessary to determine whether the problem genuinely requires such an engineering system.
+
+I have not selected a specific product or engineering solution.
+
+### Peer Review Status
+
+Peer feedback has not been collected.
+
+Therefore, no revisions based on peer feedback have been made. The recommendation is based on my current research, personal experience, and preliminary analysis.
+
+### Reflection
+
+Throughout this research process, I learned that identifying a problem is only the beginning of the engineering design process.
+
+A problem must be supported by evidence, affect identifiable stakeholders, have measurable consequences, and provide a meaningful opportunity for further investigation.
+
+I also learned that existing approaches must be evaluated before deciding whether a new engineering solution is necessary.
+
+The decision matrix helped me compare candidate problems using consistent criteria rather than relying only on personal preference.
+
+Although robotics lab organization is my recommended problem, I recognize that existing organization methods may already be sufficient if they are implemented properly.
+
+My recommendation remains open to revision if additional evidence challenges my current conclusions.
+
+### Next Steps
+
+- Obtain teacher approval for further investigation.
+- Collect baseline measurements of equipment accessibility and organization.
+- Identify commonly misplaced or difficult-to-locate tools and components.
+- Investigate the effectiveness of existing organization procedures.
+- Obtain approved stakeholder feedback.
+- Determine whether a meaningful unmet need exists.
+- Confirm compatibility with the engineering capstone requirements.
+- Establish measurable engineering requirements if the problem is validated.
+- Reconsider my backup problem if necessary.
+
+### Assistance Acknowledgment
+
+I used ChatGPT to assist with organizing research findings, completing the final problem recommendation, evaluating specific capstone requirements, identifying limitations and counterevidence, and drafting written content.
+
+### Final Research Status
+
+My preliminary problem discovery and validation research is documented.
+
+Robotics lab organization is my recommended problem for further engineering investigation.
+
+Additional local evidence, stakeholder feedback, and teacher approval are necessary before selecting or developing a final engineering solution.
