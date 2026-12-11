@@ -77,6 +77,10 @@ This is a published scholarly research article that uses original research data.
 
 This source connects to my concern that missed classroom bell notifications may reduce students' passing time. More direct evidence is needed to determine whether the bell system contributes to tardiness.
 
+### Effect on My Thinking
+
+This source helped me understand the importance of managing classroom time. It also showed me that I need additional evidence before concluding that the school bell system is responsible for missed classroom transitions.
+
 ---
 
 ## S2 — 10 Usability Heuristics for User Interface Design
@@ -228,11 +232,6 @@ This source provides practical research supporting the workplace organization me
 ### Effect on My Thinking
 
 This source helped me understand that workplace organization can affect efficiency. However, it also challenged the assumption that a new engineering solution is necessary because existing organization methods may already address some of the problem.
-
-
-### Effect on My Thinking
-
-This source helped me understand the importance of managing classroom time. It also showed me that I need additional evidence before concluding that the school bell system is responsible for missed classroom transitions.
 
 ---
 
