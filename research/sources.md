@@ -233,3 +233,116 @@ This source helped me understand that workplace organization can affect efficien
 ### Effect on My Thinking
 
 This source helped me understand the importance of managing classroom time. It also showed me that I need additional evidence before concluding that the school bell system is responsible for missed classroom transitions.
+
+---
+
+## S9 — Tool/Material Search Time Due to Lack of Visual Workplace Organization
+
+- **Author/Organization:** Manufacturing Efficiency Oracle
+- **Publication Date:** 2026
+- **Date Accessed:** 12/10/26
+- **URL:** https://atvisemarketplace.vesterbusiness.com/en/oracle/causes/tool_search_time
+- **Source Type:** Manufacturing research summary and industry guidance
+- **Candidate:** A — Disorganized Robotics Lab Tools and Parts
+
+### Relevant Findings
+
+The source explains that workers may lose productive time searching for tools and materials when storage locations are not clearly identified.
+
+Existing approaches include shadow boards, labeled storage locations, organized tool kits, and storage carts positioned near work areas.
+
+These approaches provide visual information that helps workers identify where equipment belongs.
+
+### Credibility and Limitations
+
+This source summarizes manufacturing research and provides practical workplace organization guidance.
+
+However, the available research evidence for this specific problem is limited. The source also focuses on manufacturing environments rather than high school robotics labs.
+
+Its findings should not be used to estimate the amount of time lost in my robotics lab.
+
+### Connection to Other Evidence
+
+This source connects to the EPA's 5S workplace organization method [S1], Nielsen's usability principles [S2], and the 5S manufacturing case study [S8].
+
+### Effect on My Thinking
+
+This source helped me identify visual tool storage as an existing approach. Shadow boards and labeled storage locations may make tools easier to locate and missing items easier to identify.
+
+However, these approaches may still depend on students consistently returning equipment.
+
+---
+
+## S10 — Add a Milwaukee Tool to Your Inventory
+
+- **Author/Organization:** Milwaukee Tool
+- **Publication Date:** Not specified
+- **Date Accessed:** 12/10/26
+- **URL:** https://onekeysupport.milwaukeetool.com/en/knowledge/add-milwaukee-tool
+- **Source Type:** Manufacturer product documentation
+- **Candidate:** A — Disorganized Robotics Lab Tools and Parts
+
+### Relevant Findings
+
+Milwaukee's ONE-KEY system allows users to create digital inventory records for tools and equipment.
+
+Users can document information such as tool categories, assigned locations, assigned individuals, equipment availability, and identification numbers.
+
+This provides a method for organizing equipment information and maintaining accountability.
+
+### Credibility and Limitations
+
+Milwaukee Tool is an established tool and equipment manufacturer. Its official documentation is a primary source for understanding the features of its inventory management system.
+
+However, the company has a commercial interest in promoting its products. The documentation does not provide independent evidence of how effectively the system would perform in a high school robotics lab.
+
+### Connection to Other Evidence
+
+This source connects to the organization and identification principles described in the EPA's 5S method [S1].
+
+Unlike physical organization methods, a digital inventory system focuses on recording information about equipment and its availability.
+
+### Effect on My Thinking
+
+This source helped me recognize that equipment organization may involve accountability in addition to physical storage.
+
+A digital inventory system could help identify who is responsible for certain tools. However, its effectiveness may depend on users consistently updating equipment information.
+
+---
+
+## S11 — Assign a Barcode to Your Tool
+
+- **Author/Organization:** Milwaukee Tool
+- **Publication Date:** Not specified
+- **Date Accessed:** 12/10/26
+- **URL:** https://onekeysupport.milwaukeetool.com/en/knowledge/assign-barcode
+- **Source Type:** Manufacturer product documentation
+- **Candidate:** A — Disorganized Robotics Lab Tools and Parts
+
+### Relevant Findings
+
+Milwaukee's ONE-KEY application allows users to associate individual tools with barcodes or asset identification tags.
+
+Users can scan these barcodes using a smartphone camera to identify equipment within a digital inventory system.
+
+This approach can be used with smaller hand tools that do not have built-in electronic tracking technology.
+
+### Credibility and Limitations
+
+This source is official documentation from the manufacturer of the ONE-KEY system. It provides direct information about how its barcode identification feature operates.
+
+However, it does not independently evaluate the effectiveness of barcode tracking in educational environments.
+
+Barcode identification also depends on readable labels and consistent participation. A barcode alone does not automatically determine a tool's physical location.
+
+### Connection to Other Evidence
+
+This source expands on the digital inventory management approach described in S10.
+
+It also relates to Nielsen's usability principles [S2] because equipment identification should be accessible and understandable to users.
+
+### Effect on My Thinking
+
+This source helped me understand how existing inventory systems can identify individual tools without requiring expensive electronic tracking equipment for every item.
+
+However, scanning tools may introduce additional steps that students must complete when using or returning equipment. I need to consider whether these steps would be practical in a shared robotics lab.
