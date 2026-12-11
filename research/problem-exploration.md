@@ -352,3 +352,212 @@ The additional research helped me understand the possible consequences, affected
 Robotics lab organization is currently my leading candidate, while drinking fountain maintenance is my backup.
 
 This decision is preliminary. My next step is to investigate existing approaches to robotics lab organization and determine whether a meaningful unmet need remains.
+
+---
+
+# Day 4 — Compare Problems and Evaluate Scope
+
+## Decision Matrix
+
+I developed a decision matrix to compare my three candidate problems using consistent evaluation criteria.
+
+### Scoring Scale
+
+- **1:** Very weak
+- **2:** Weak
+- **3:** Moderate
+- **4:** Strong
+- **5:** Very strong
+
+All criteria are weighted equally because I have not established enough evidence to justify prioritizing one criterion over another.
+
+### Evaluation Criteria
+
+- **Evidence of Need:** Strength and relevance of the available research.
+- **Potential Impact:** Possible benefits to affected stakeholders if the problem is addressed.
+- **Research Accessibility:** Ability to access the setting, resources, and information needed for investigation.
+- **Measurability:** Ability to collect objective evidence and evaluate outcomes.
+- **Remaining Need:** Potential limitations of existing approaches.
+- **Feasibility:** Ability to investigate the problem within available time, resources, and permissions.
+- **Engineering Relevance:** Potential for meaningful engineering investigation and evaluation.
+
+### Candidate Comparison
+
+| Evaluation Criterion | Candidate A: Robotics Lab Organization | Candidate B: Classroom Bell Notifications | Candidate C: Drinking Fountain Maintenance |
+|---|---:|---:|---:|
+| Evidence of Need | 4 | 2 | 4 |
+| Potential Impact | 4 | 3 | 5 |
+| Research Accessibility | 5 | 3 | 3 |
+| Measurability | 5 | 4 | 3 |
+| Remaining Need | 3 | 3 | 3 |
+| Feasibility | 5 | 3 | 2 |
+| Engineering Relevance | 4 | 4 | 4 |
+| **Total Score** | **30/35** | **22/35** | **24/35** |
+
+These scores represent my preliminary judgments based on available research and personal experience. They are not experimentally measured results.
+
+---
+
+## Candidate A — Robotics Lab Organization
+
+### Justification
+
+Candidate A received the highest overall score because it appears to provide a manageable investigation setting, accessible resources, and potential measurable outcomes.
+
+The EPA's 5S method and the research by Gupta and Chandna support the relationship between workplace organization and efficiency [S1, S8].
+
+Additional sources describe usability principles, visual storage, and digital equipment management systems [S2, S9, S10, S11].
+
+Because I have direct experience working in the robotics lab, I may be able to investigate the problem without requiring access to complex school infrastructure.
+
+Potential measurable outcomes include:
+
+- Time required to locate specific tools.
+- Number of misplaced or missing items.
+- Accuracy of equipment storage locations.
+- Frequency of equipment being returned incorrectly.
+- Time required to return tools after use.
+
+However, the remaining need received a moderate score because established organization methods may already address the problem.
+
+Further investigation is necessary to determine whether the current organization system is inadequate or whether existing procedures are not being followed consistently.
+
+---
+
+## Candidate B — Classroom Bell Notifications
+
+### Justification
+
+Candidate B received the lowest overall score because the available research does not directly establish that unreliable school bells cause missed classroom transitions or student tardiness.
+
+Kraft and Monti-Nussbaum discuss classroom interruptions and tardiness [S6], while Alberta Education describes auditory signals and classroom transition routines [S7].
+
+Although these sources provide relevant background information, additional evidence about the school's bell system would be necessary.
+
+Potential measurable outcomes include:
+
+- Frequency of missed bell notifications.
+- Time between scheduled dismissal and actual dismissal.
+- Available passing time.
+- Audibility of notifications in different classrooms.
+
+Investigating this problem may require access to school notification equipment, classroom conditions, and administrative procedures.
+
+The problem has engineering relevance, but its actual cause remains uncertain.
+
+---
+
+## Candidate C — Drinking Fountain Maintenance
+
+### Justification
+
+Candidate C received the second-highest overall score because drinking water access and maintenance may affect a large portion of the school population.
+
+The CDC and EPA provide guidance regarding clean, functional, and properly maintained drinking water facilities [S3, S4, S5].
+
+Potential measurable outcomes include:
+
+- Number of functional drinking fountains.
+- Visible cleanliness conditions.
+- Water flow and accessibility.
+- Frequency of maintenance.
+- Availability of drinking water facilities.
+
+However, investigating potential water-quality concerns may require specialized testing, maintenance records, school permission, and appropriate safety procedures.
+
+Visible buildup and cloudy-looking water do not establish that drinking water is contaminated.
+
+Although this problem may have a significant potential impact, its investigation could be more difficult to complete within the available capstone resources.
+
+---
+
+## Decision Matrix Results
+
+| Rank | Candidate | Total Score |
+|---|---|---:|
+| 1 | A — Robotics Lab Organization | 30/35 |
+| 2 | C — Drinking Fountain Maintenance | 24/35 |
+| 3 | B — Classroom Bell Notifications | 22/35 |
+
+The decision matrix suggests that robotics lab organization is currently the most appropriate candidate for further investigation.
+
+Drinking fountain maintenance remains my backup problem.
+
+The results do not establish that robotics lab organization is the most severe problem. Instead, they suggest that it may be the most practical and appropriate problem to investigate within the engineering capstone.
+
+---
+
+## Selected Problem for Further Investigation
+
+**Disorganized tools and parts in a shared high school robotics lab.**
+
+Students working in a shared robotics lab may experience difficulty locating tools and parts when equipment is misplaced, storage locations are unclear, or items are not consistently returned.
+
+These conditions may reduce productive work time and interrupt engineering activities.
+
+Existing approaches address workplace organization, visual storage, and equipment accountability. However, further investigation is needed to determine whether these approaches adequately address the conditions in my robotics lab.
+
+---
+
+## Preliminary Problem Scope
+
+### Included in the Investigation
+
+- One high school robotics lab.
+- Shared hand tools and commonly used robotics components.
+- Existing storage locations and organization procedures.
+- Equipment accessibility and identification.
+- Time required to locate and return equipment.
+- Potential limitations of existing organization methods.
+
+### Excluded from the Investigation
+
+- Organization of every classroom on campus.
+- Personal tools and equipment outside the shared robotics lab.
+- Redesigning the entire robotics lab.
+- Developing a final product before validating the problem.
+- Monitoring individual students without appropriate approval.
+- Making conclusions about student behavior without supporting evidence.
+
+Limiting the investigation to one robotics lab and commonly used equipment may make the problem more manageable within the capstone timeline.
+
+---
+
+## Preliminary Constraints
+
+- Available class and project time.
+- Access to the robotics lab.
+- Available storage space.
+- Existing school equipment and organization procedures.
+- Potential material and technology costs.
+- Teacher approval for research involving participants.
+- Student privacy and safety requirements.
+- Avoiding unnecessary disruption to robotics activities.
+
+These constraints will need to be confirmed before conducting formal investigations.
+
+---
+
+## Limitations of the Decision Matrix
+
+The decision matrix is based on available secondary research, personal experience, and preliminary judgments.
+
+I have not collected local measurements, conducted formal interviews, or completed structured observations.
+
+The scores may change if additional evidence becomes available.
+
+For example, robotics lab organization may become less appropriate if existing organization methods already address the problem effectively. Drinking fountain maintenance may become more appropriate if relevant maintenance records and resources become available.
+
+Therefore, the decision matrix supports a preliminary recommendation rather than a final conclusion about the severity of each problem.
+
+---
+
+## Day 4 Conclusion
+
+Based on the available research, comparison of existing approaches, and decision matrix results, I selected robotics lab organization as the problem I recommend for further engineering investigation.
+
+This candidate provides a potentially manageable scope, accessible investigation setting, and measurable outcomes.
+
+However, additional local evidence is necessary to validate the problem and determine whether a meaningful unmet need exists.
+
+I have not selected a final engineering solution.
