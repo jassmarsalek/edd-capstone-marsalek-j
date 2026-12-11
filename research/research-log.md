@@ -127,3 +127,100 @@ My decision is preliminary, and I have not selected a final engineering solution
 ### Assistance Acknowledgment
 
 I used ChatGPT to assist with organizing additional research sources, evaluating evidence, identifying stakeholders, comparing candidate problems, and drafting written content.
+
+---
+
+## Day 3 — Analyze Existing Approaches
+
+**Date:** 12/10/2026
+
+### Questions and Searches
+
+I focused my research on existing approaches to my tentative leading problem, disorganized robotics lab tools and parts.
+
+My research focused on the following questions:
+
+- What existing approaches address workplace organization?
+- How do existing approaches help users locate and return tools?
+- How do equipment inventory systems improve accountability?
+- What are the strengths and limitations of each approach?
+- Is there a meaningful unmet need that deserves further engineering investigation?
+
+I expanded my research from eight sources to eleven sources by investigating visual tool storage, digital inventory management, and barcode-based equipment identification.
+
+### Evidence and Decisions
+
+I identified three existing approaches to robotics lab organization:
+
+**Approach 1 — 5S Workplace Organization**
+
+The EPA describes 5S as a structured method for organizing and maintaining a workspace [S1]. Gupta and Chandna reported improvements in workplace organization and tool-searching efficiency after implementing 5S in a manufacturing company [S8].
+
+This approach provides established organization procedures but depends on consistent participation from users.
+
+**Approach 2 — Visual Tool Storage and Shadow Boards**
+
+Visual storage methods use labels, outlines, and designated storage locations to make tools easier to identify and locate [S9].
+
+This approach also relates to Nielsen's usability principle of recognition rather than recall [S2].
+
+Visual storage can make missing tools easier to identify, but it does not necessarily identify who removed a tool or where it is currently located.
+
+**Approach 3 — Digital Tool Inventory and Checkout Systems**
+
+Milwaukee Tool's ONE-KEY system allows users to maintain digital equipment records, document assignments, and identify individual tools using barcodes [S10, S11].
+
+This approach may improve equipment accountability, but it requires users to consistently update inventory information. Additional scanning or checkout procedures may also introduce unnecessary steps during robotics activities.
+
+### Comparison of Existing Approaches
+
+I compared the three approaches based on their primary purpose, technology requirements, equipment accountability, user participation, potential costs, and limitations.
+
+The 5S method focuses on overall workplace organization. Visual storage focuses on making equipment locations and missing tools easier to identify. Digital inventory systems focus on equipment records and accountability.
+
+Although these approaches address different aspects of the problem, they all depend on consistent participation from users.
+
+### Potential Unmet Need
+
+A potential unmet need is maintaining an organized shared robotics workspace where students can locate tools and parts efficiently and identify missing equipment without introducing excessive additional steps during normal robotics activities.
+
+However, I have not confirmed that this unmet need exists in my school's robotics lab.
+
+Existing approaches may already be sufficient if they are implemented and maintained properly.
+
+### Reflection
+
+Before investigating existing approaches, I assumed that robotics lab organization might require a new engineering solution.
+
+I learned that several established methods already address workplace organization, equipment accessibility, and accountability.
+
+I also realized that an approach can be effective in one environment but may not be practical in another. For example, a digital inventory system designed for construction companies may introduce unnecessary complexity in a high school robotics lab.
+
+Another important consideration is that physical storage systems and digital inventory systems both depend on users consistently following procedures.
+
+The research helped me understand that identifying limitations in existing approaches does not automatically prove that a new solution is necessary.
+
+I need to investigate the actual conditions in my robotics lab before determining whether a meaningful unmet need exists.
+
+### Current Decision
+
+Candidate A, disorganized robotics lab tools and parts, remains my tentative leading problem.
+
+Candidate C, poorly maintained campus drinking fountains, remains my backup problem.
+
+Robotics lab organization appears to have potential measurable outcomes and a manageable investigation setting. However, additional local evidence is necessary to determine whether the problem is significant enough for further engineering investigation.
+
+I have not selected or designed a final solution.
+
+### Next Steps
+
+- Compare the three candidate problems using consistent evaluation criteria.
+- Evaluate the scope and feasibility of investigating robotics lab organization.
+- Identify potential constraints and resources.
+- Develop investigation questions and preliminary success measures.
+- Evaluate compatibility with the engineering capstone requirements.
+- Identify additional evidence needed before making a final recommendation.
+
+### Assistance Acknowledgment
+
+I used ChatGPT to assist with identifying existing approaches, organizing research sources, comparing strengths and limitations, identifying a potential unmet need, and drafting written content.
